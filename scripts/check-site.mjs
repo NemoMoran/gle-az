@@ -231,7 +231,7 @@ for (const vp of viewports) {
   const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'de-DE' })
   const page = await context.newPage()
   await page.goto(base + '/kontakt', { waitUntil: 'networkidle' })
-  for (const prefix of ['mailto:', 'tel:', 'https://wa.me/']) {
+  for (const prefix of ['https://wa.me/491746348815?text=']) {
     report(await page.locator(`.direct-contact a[href^="${prefix}"]`).isVisible(), 'direct contact: ' + prefix)
   }
 

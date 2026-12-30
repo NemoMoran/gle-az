@@ -65,6 +65,7 @@ export const site: SiteConfig = {
     country: 'Deutschland',
   },
   contact: {
+    whatsapp: '+49 174 6348815',
     phone: null,
     email: null,
   },

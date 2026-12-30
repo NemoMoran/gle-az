@@ -24,7 +24,7 @@ export function KontaktPage() {
   return (
     <>
       <PageHero eyebrow="Kontakt" title="Sprechen wir über Ihr Vorhaben."
-        lead="Rufen Sie uns an oder schreiben Sie uns per E-Mail oder WhatsApp." size="compact" />
+        lead="Schreiben Sie uns direkt über WhatsApp." size="compact" />
       <div className="container page-body contact__grid">
         <section className="direct-contact">
           <h2>Direkt Kontakt aufnehmen</h2>

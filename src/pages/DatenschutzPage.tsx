@@ -7,7 +7,7 @@ import { formattedAddress, site } from '../config/site'
 export function DatenschutzPage() {
   usePageMeta(
     'Datenschutz · GLE',
-    'Datenschutzerklärung der Website von GLE, Green Life Engineering: Verantwortlicher, Hosting, Kontaktformular und Ihre Rechte.',
+    'Datenschutzerklärung der Website von GLE, Green Life Engineering: Verantwortlicher, Hosting, Kontaktaufnahme und Ihre Rechte.',
   )
   const address = formattedAddress()
 
@@ -20,7 +20,7 @@ export function DatenschutzPage() {
           <p>
             <strong>Entwurf.</strong> Dieser Text beschreibt den aktuellen Stand der Website und muss vor
             der Veröffentlichung um Verantwortlichen, Hosting-Anbieter und den tatsächlichen Versandweg
-            des Kontaktformulars ergänzt und rechtlich geprüft werden.
+            der Kontaktaufnahme ergänzt und rechtlich geprüft werden.
           </p>
         </div>
 
@@ -57,20 +57,8 @@ export function DatenschutzPage() {
             DSGVO). <Draft value={null} hint="Speicherdauer der Logfiles" />
           </p>
 
-          <h2>3. Kontaktformular</h2>
-          <p>
-            Wenn Sie uns über das Kontaktformular schreiben, verarbeiten wir die von Ihnen eingegebenen
-            Angaben (Name, E-Mail-Adresse, optional Telefonnummer, Ihr Interesse und Ihre Nachricht)
-            ausschließlich zur Bearbeitung Ihrer Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Die Daten werden
-            gelöscht, sobald die Anfrage abgeschlossen ist und keine gesetzlichen Aufbewahrungspflichten
-            entgegenstehen.
-          </p>
-          <p>
-            <mark className="todo">
-              [Hinweis: In der aktuellen Vorschau überträgt das Formular keine Daten. Vor der Anbindung
-              eines Versandwegs sind Empfänger, eingesetzte Dienstleister und Speicherdauer zu ergänzen.]
-            </mark>
-          </p>
+          <h2>3. Kontaktaufnahme</h2>
+          <p>Sie können uns per E-Mail, Telefon oder WhatsApp kontaktieren. Wir nutzen Ihre Angaben zur Bearbeitung Ihrer Anfrage. Beim Öffnen des WhatsApp-Links stellen Sie eine Verbindung zu WhatsApp her. Alternativ können Sie uns direkt anrufen oder eine E-Mail schreiben.</p>
 
           <h2>4. Keine Cookies, keine Analyse-Dienste</h2>
           <p>

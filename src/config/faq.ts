@@ -26,7 +26,7 @@ export const faqItems: FaqItem[] = [
   {
     question: 'Ist eine Anfrage auch ohne konkrete Planung möglich?',
     answer: [
-      'Ja. Viele Gespräche beginnen mit einer offenen Frage. Im ersten Schritt klären wir Ihren Bedarf, erst danach entsteht ein Vorschlag. Wählen Sie im Formular einfach „Noch unsicher“.',
+      'Ja. Viele Gespräche beginnen mit einer offenen Frage. Im ersten Schritt klären wir Ihren Bedarf, erst danach entsteht ein Vorschlag.',
     ],
   },
   {

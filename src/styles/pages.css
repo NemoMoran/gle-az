@@ -2349,3 +2349,9 @@
     transform: scale(1.06);
   }
 }
+
+.direct-contact { display: grid; align-content: start; gap: 1.25rem; min-width: 0; }
+.direct-contact a { display: inline-flex; align-items: center; gap: .85rem; justify-self: start; overflow-wrap: anywhere; }
+.direct-contact svg { flex: none; }
+.direct-contact a:not(.btn) { color: var(--forest); text-underline-offset: .2em; }
+.direct-contact p:last-child { font-size: 1rem; color: var(--ink-2); }
